@@ -1,17 +1,23 @@
 # Day 1: Read the logs
 
-What I built: ...
+What I built: Today I have built the python script to count requests, paths and status codes from log file.
 
-What it printed: ...
+What it printed: The output shows the number of requests per path, status codes to identify the errors (5xx).
 
-What I learned: ...
+output
+======
+Service: anna-bakery-orders (Anna Bakery, Chennai), day 2026-12-01
+First line: 2026-12-01 00:00:55 GET / 200 50ms
+Requests: 6165
+Per path: {'/checkout': 1061, '/order': 1052, '/': 1040, '/health': 1036, '/menu': 1014, '/cart': 962}
+Status codes: {200: 6113, 500: 3, 504: 49}
+Error log lines: 37
+Summary: 6165 requests, 52 errors (5xx), 37 error log lines
+
+What I learned: As an SRE engineer, it is important to analyze log files before investigating an issue. This Python script reads one day of logs from the Practice Shop ordering service and counts requests, paths, and status codes.
 
 ![output](output_day1.png)
 
-> How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
-
----
-<details><summary>Only if you use a laptop with Git (not needed in the browser)</summary>
 
 ## Learn
 - A log line = one event: time, what, result, how long

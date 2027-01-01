@@ -1,17 +1,46 @@
 # Day 2: Error rate per hour
 
-What I built: ...
+## What I Built
 
-What it printed: ...
+Today, I developed a Python script called `error_rate.py` to calculate the hourly HTTP 5xx error rate from application log data.
 
-What I learned: ...
+The script processes application logs, groups requests by hour, counts total requests and server-side errors, and identifies the hour with the highest error percentage.
+
+## How It Works
+
+1. Loads application log records using the `ops_data` module.
+2. Parses each log entry to extract the timestamp and HTTP status code.
+3. Groups requests into 24 hourly buckets.
+4. Counts total requests and HTTP 5xx errors for each hour.
+5. Calculates the hourly error percentage.
+6. Identifies the hour with the highest error rate.
+
+## Key Formula
+
+Error Rate (%) = (Number of 5xx Errors / Total Requests) × 100
+
+## What I Learned
+
+- How to process application logs using Python.
+- How to group log records based on time.
+- How to classify HTTP 5xx server errors.
+- How to calculate hourly error percentages.
+- How to use Python dictionaries and lambda functions for data analysis.
+- How error-rate analysis helps SRE engineers identify service degradation.
+
+## Key Finding
+
+The script identified 16:00 as the hour with the highest server error rate, reporting 16.5%.
+
+## Why It Matters for SRE
+
+Hourly error-rate analysis helps engineers identify service degradation, investigate incidents, understand failure patterns and develop better monitoring and alerting strategies.
+
+**Day 2 takeaway:** Monitoring the number of errors is useful, but understanding the error rate over time provides better visibility into service reliability.
 
 ![output](output_day2.png)
 
-> How: open Day 2 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day2.png (that exact name) so the picture line shows it.
-
 ---
-<details><summary>Only if you use a laptop with Git (not needed in the browser)</summary>
 
 ## Learn
 - 5xx = the server failed the user

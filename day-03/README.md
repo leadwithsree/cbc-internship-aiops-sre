@@ -1,10 +1,10 @@
 # Day 3: Latency percentiles
 
-****What I Built: ****
+**What I Built:**
 
 Developed a Python script (latency.py) to analyse application response times from log data.
 
-****What it prints: ****
+**What it prints:**
 
 The script groups request latency by hour and calculates average latency, p50, p95 and p99 percentiles.
 

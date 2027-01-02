@@ -1,16 +1,16 @@
 # Day 3: Latency percentiles
 
-What I Built: 
+**What I Built: **
 
 Developed a Python script (latency.py) to analyse application response times from log data.
 
-What it prints: 
+**What it prints: **
 
 The script groups request latency by hour and calculates average latency, p50, p95 and p99 percentiles.
 
 It also identifies the slowest hour based on p95 latency.
 
-What I Learned:
+**What I Learned:**
 
 Understanding application latency and response times.
 
@@ -26,13 +26,13 @@ Using lambda functions to identify the slowest hour.
 
 Understanding tail latency and its importance in production monitoring.
 
-Why It Matters for SRE
+**Why It Matters for SRE**
 
 Latency analysis helps SRE engineers understand application performance, identify slow requests, detect performance degradation and improve user experience.
 
 Monitoring p95 and p99 latency provides better visibility into slow requests that average latency might hide.
 
-Day 3 Takeaway
+**Day 3 Takeaway**
 
 A service being available does not necessarily mean it is performing well.
 

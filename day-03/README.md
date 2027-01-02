@@ -1,17 +1,49 @@
 # Day 3: Latency percentiles
 
-What I built: ...
+What I Built: 
 
-What it printed: ...
+Developed a Python script (latency.py) to analyse application response times from log data.
 
-What I learned: ...
+What it prints: 
+
+The script groups request latency by hour and calculates average latency, p50, p95 and p99 percentiles.
+
+It also identifies the slowest hour based on p95 latency.
+
+What I Learned:
+
+Understanding application latency and response times.
+
+Calculating average response time.
+
+Understanding p50, p95 and p99 latency percentiles.
+
+Grouping application requests by hour using Python dictionaries.
+
+Using sorting and list comprehensions for data processing.
+
+Using lambda functions to identify the slowest hour.
+
+Understanding tail latency and its importance in production monitoring.
+
+Why It Matters for SRE
+
+Latency analysis helps SRE engineers understand application performance, identify slow requests, detect performance degradation and improve user experience.
+
+Monitoring p95 and p99 latency provides better visibility into slow requests that average latency might hide.
+
+Day 3 Takeaway
+
+A service being available does not necessarily mean it is performing well.
+
+Understanding latency percentiles helps us measure application performance from the user's perspective and build more reliable services.
+
+
 
 ![output](output_day3.png)
 
-> How: open Day 3 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day3.png (that exact name) so the picture line shows it.
 
 ---
-<details><summary>Only if you use a laptop with Git (not needed in the browser)</summary>
 
 ## Learn
 - The average hides the slow users
